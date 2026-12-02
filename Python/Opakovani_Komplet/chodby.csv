@@ -1,0 +1,8 @@
+mistnost_1;mistnost_2
+Vchod;Recepce
+Recepce;Chodba_A
+Recepce;Chodba_B
+Chodba_A;Ucebna_101
+Chodba_B;Laborator
+Chodba_B;Sklad
+Ucebna_101;Laborator
